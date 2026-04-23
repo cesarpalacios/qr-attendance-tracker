@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QR Attendance Tracker</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/html5-qrcode@2.3.8/html5-qrcode.min.js"></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>QR Attendance</h1>
+            <p class="subtitle">Escanea el codigo QR para registrar asistencia</p>
+        </header>
+
+        <div class="config-section">
+            <div class="field">
+                <label for="event-id">Event ID</label>
+                <input type="text" id="event-id" placeholder="EVT-001" />
+            </div>
+            <div class="field">
+                <label for="scan-type">Tipo</label>
+                <select id="scan-type">
+                    <option value="entrada">Entrada</option>
+                    <option value="salida">Salida</option>
+                </select>
+            </div>
+        </div>
+
+        <div id="video-container">
+            <div id="qr-video"></div>
+        </div>
+
+        <div id="btn-container">
+            <button id="btn-start" onclick="startScanner()" class="btn btn-primary">Iniciar Scanner</button>
+            <button id="btn-stop" onclick="stopScanner()" class="btn btn-danger" style="display:none">Detener</button>
+        </div>
+
+        <div id="result"></div>
+
+        <div class="manual-section">
+            <p class="divider-text">o ingresa manualmente</p>
+            <div class="manual-row">
+                <input type="text" id="manual-id" placeholder="UNAL-0001" />
+                <button onclick="manualEntry()" class="btn btn-secondary">Registrar</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>QR Attendance Tracker &bull; Open Source</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

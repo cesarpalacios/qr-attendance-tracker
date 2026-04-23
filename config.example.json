@@ -1,0 +1,7 @@
+{
+    "sheet_id": "TU_SHEET_ID_AQUI",
+    "credentials_file": "credentials.json",
+    "apps_script_url": "https://script.google.com/macros/s/TU_DEPLOYMENT_ID/exec",
+    "id_prefix": "UNAL",
+    "qr_prefix": "qrattn"
+}
